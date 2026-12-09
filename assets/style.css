@@ -121,9 +121,9 @@ p.lede {
 .top-illustration {
   display: block;
   width: 100%;
-  height: 230px;
+  height: 400px;
   object-fit: cover;
-  object-position: center 35%;
+  object-position: center 38%;
 }
 
 .intro-card .profile-header {
@@ -136,7 +136,9 @@ p.lede {
 
 .intro-card .profile-header .avatar-img,
 .intro-card .profile-header .avatar {
-  margin-top: -55px;
+  width: 130px;
+  height: 130px;
+  margin-top: -65px;
   border: 4px solid #fff;
   box-shadow: 0 2px 6px rgba(0,0,0,0.18);
 }
@@ -147,7 +149,7 @@ p.lede {
 
 @media (max-width: 680px) {
   .top-illustration {
-    height: 150px;
+    height: 230px;
   }
   .intro-card .profile-header {
     flex-direction: column;
@@ -158,7 +160,9 @@ p.lede {
   }
   .intro-card .profile-header .avatar-img,
   .intro-card .profile-header .avatar {
-    margin-top: -45px;
+    width: 110px;
+    height: 110px;
+    margin-top: -55px;
   }
   .intro-card .profile-header-text {
     padding-bottom: 0;
@@ -223,6 +227,13 @@ p.lede {
 .entry .details h3 { margin-bottom: 0.15rem; }
 .entry .details .place { color: #333; margin-bottom: 0.15rem; }
 .entry .details .note { color: var(--gray-text); font-size: 0.92rem; }
+
+.research-link-note {
+  color: var(--gray-text);
+  font-size: 0.92rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin-top: 1.1rem;
+}
 
 @media (max-width: 560px) {
   .entry { grid-template-columns: 1fr; }

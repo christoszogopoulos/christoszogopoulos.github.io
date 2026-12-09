@@ -108,21 +108,39 @@ p.lede {
   margin-bottom: 1.8rem;
 }
 
-/* ---------- Intro card (illustration + profile, as one unit) ---------- */
+/* ---------- Intro card (illustration + profile, side by side) ---------- */
 .intro-card {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
   background: var(--bg-soft);
   border: 1px solid var(--rule-gray);
-  border-radius: 10px;
-  padding: 1.5rem 1.5rem 1.7rem;
+  border-radius: 12px;
+  padding: 1.5rem;
   margin-bottom: 2rem;
 }
 
 .top-illustration {
   display: block;
-  width: 100%;
-  max-width: 100%;
-  border-radius: 6px;
-  margin-bottom: 1.3rem;
+  flex-shrink: 0;
+  width: 240px;
+  max-width: 38%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 680px) {
+  .intro-card {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+  .top-illustration {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+  }
 }
 
 /* ---------- Profile header (photo + name) ---------- */
@@ -131,6 +149,20 @@ p.lede {
   align-items: center;
   gap: 1.5rem;
   margin-bottom: 0;
+}
+.intro-card .profile-header {
+  flex: 1;
+  min-width: 0;
+}
+@media (max-width: 680px) {
+  .intro-card .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .intro-card .profile-header .avatar-img,
+  .intro-card .profile-header .avatar {
+    margin: 0 auto;
+  }
 }
 .avatar,
 .avatar-img {

@@ -108,6 +108,16 @@ p.lede {
   margin-bottom: 1.8rem;
 }
 
+/* ---------- Top illustration ---------- */
+.top-illustration {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--rule-gray);
+  margin-bottom: 1.8rem;
+}
+
 /* ---------- Profile header (photo + name) ---------- */
 .profile-header {
   display: flex;

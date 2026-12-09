@@ -108,22 +108,33 @@ p.lede {
   margin-bottom: 1.8rem;
 }
 
-/* ---------- Intro card (LinkedIn-style cover banner + overlapping avatar) ---------- */
-.intro-card {
+/* ---------- Hero banner (full-bleed, edge-to-edge of the browser) ---------- */
+.hero-banner {
+  width: 100vw;
   position: relative;
-  background: var(--bg-soft);
-  border: 1px solid var(--rule-gray);
-  border-radius: 12px;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
   overflow: hidden;
-  margin-bottom: 2.5rem;
 }
 
 .top-illustration {
   display: block;
   width: 100%;
-  height: 560px;
+  height: 680px;
   object-fit: cover;
   object-position: center 38%;
+}
+
+/* ---------- Intro card (profile info below the banner, avatar overlapping it) ---------- */
+.intro-card {
+  position: relative;
+  background: var(--bg-soft);
+  border: 1px solid var(--rule-gray);
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  margin-bottom: 2.5rem;
 }
 
 .intro-card .profile-header {
@@ -149,7 +160,7 @@ p.lede {
 
 @media (max-width: 680px) {
   .top-illustration {
-    height: 320px;
+    height: 400px;
   }
   .intro-card .profile-header {
     flex-direction: column;

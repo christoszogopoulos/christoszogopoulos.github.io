@@ -108,38 +108,60 @@ p.lede {
   margin-bottom: 1.8rem;
 }
 
-/* ---------- Intro card (illustration + profile, side by side) ---------- */
+/* ---------- Intro card (LinkedIn-style cover banner + overlapping avatar) ---------- */
 .intro-card {
-  display: flex;
-  align-items: center;
-  gap: 1.8rem;
+  position: relative;
   background: var(--bg-soft);
   border: 1px solid var(--rule-gray);
   border-radius: 12px;
-  padding: 1.5rem;
-  margin-bottom: 2rem;
+  overflow: hidden;
+  margin-bottom: 2.5rem;
 }
 
 .top-illustration {
   display: block;
-  flex-shrink: 0;
-  width: 240px;
-  max-width: 38%;
-  height: auto;
-  border-radius: 8px;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.intro-card .profile-header {
+  position: relative;
+  align-items: flex-end;
+  gap: 1.3rem;
+  margin-top: 0;
+  padding: 0 1.5rem 1.3rem;
+}
+
+.intro-card .profile-header .avatar-img,
+.intro-card .profile-header .avatar {
+  margin-top: -55px;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+}
+
+.intro-card .profile-header-text {
+  padding-bottom: 0.2rem;
 }
 
 @media (max-width: 680px) {
-  .intro-card {
-    flex-direction: column;
-    align-items: stretch;
-    text-align: center;
-  }
   .top-illustration {
-    width: 100%;
-    max-width: 280px;
-    margin: 0 auto;
+    height: 150px;
+  }
+  .intro-card .profile-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 0;
+    padding: 0 1.2rem 1.3rem;
+  }
+  .intro-card .profile-header .avatar-img,
+  .intro-card .profile-header .avatar {
+    margin-top: -45px;
+  }
+  .intro-card .profile-header-text {
+    padding-bottom: 0;
   }
 }
 
@@ -149,20 +171,6 @@ p.lede {
   align-items: center;
   gap: 1.5rem;
   margin-bottom: 0;
-}
-.intro-card .profile-header {
-  flex: 1;
-  min-width: 0;
-}
-@media (max-width: 680px) {
-  .intro-card .profile-header {
-    flex-direction: column;
-    text-align: center;
-  }
-  .intro-card .profile-header .avatar-img,
-  .intro-card .profile-header .avatar {
-    margin: 0 auto;
-  }
 }
 .avatar,
 .avatar-img {
